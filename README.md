@@ -23,17 +23,17 @@ ResQRide is an IoT-based Smart Helmet Device designed to detect potential road a
 
 ## Working Prototype
 
-![ResQRide Prototype](assets/prototype.jpeg)
+<img src="assets/prototype.jpeg" width="400" alt="ResQRide Prototype">
 
 ## Project Demonstration
 
 ### Emergency Incoming Call
 
-![Incoming Call](assets/incoming-call.jpeg)
+<img src="assets/incoming-call.jpeg" width="300" alt="Emergency Incoming Call">
 
 ### Emergency SMS Alert
 
-![SMS Alert](assets/sms-alert.jpeg)
+<img src="assets/sms-alert.jpeg" width="300" alt="Emergency SMS Alert">
 
 *Note: GPS integration was attempted, but the GPS module was defective during testing. Therefore, the SMS indicates that a GPS fix is unavailable.*
 
