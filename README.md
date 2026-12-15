@@ -22,7 +22,6 @@ ResQRide is an IoT-based Smart Helmet Device designed to detect potential road a
 - 3.3V Voltage Regulator
 
 ## Working Prototype
-
 <img src="assets/prototype.jpeg" width="300" alt="ResQRide Prototype">
 
 ## Project Demonstration
