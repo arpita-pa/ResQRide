@@ -23,7 +23,7 @@ ResQRide is an IoT-based Smart Helmet Device designed to detect potential road a
 
 ## Working Prototype
 
-<img src="assets/prototype.jpeg" width="400" alt="ResQRide Prototype">
+<img src="assets/prototype.jpeg" width="300" alt="ResQRide Prototype">
 
 ## Project Demonstration
 
